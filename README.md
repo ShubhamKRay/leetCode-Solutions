@@ -82,6 +82,7 @@ Each file or folder is organized using the problem number and name for easy navi
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0724-find-pivot-index](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0912-sort-an-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/1046-last-stone-weight) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -235,4 +236,8 @@ Each file or folder is organized using the problem number and name for easy navi
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0912-sort-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
