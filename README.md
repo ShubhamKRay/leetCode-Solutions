@@ -79,6 +79,7 @@ Each file or folder is organized using the problem number and name for easy navi
 | ------- |
 | [0001-two-sum](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0912-sort-an-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0912-sort-an-array) |
@@ -103,6 +104,7 @@ Each file or folder is organized using the problem number and name for easy navi
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
