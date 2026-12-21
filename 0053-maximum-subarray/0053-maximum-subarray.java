@@ -1,25 +1,20 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-       int maxi = Integer.MIN_VALUE;
-       int sum = 0;
-       int ansStart = -1, ansEnd = -1;
-       int start = 0;
+     int sum = 0;
+     int maxi = Integer.MIN_VALUE;
 
-       for(int i=0; i<nums.length; i++){
-        if(sum == 0){
-            start = i;
-        } 
+     for(int i=0; i<nums.length; i++){
+        // step1 : sum create karte hai
         sum = sum + nums[i];
 
-        if(sum > maxi){
-            maxi = sum;
-            ansStart = start;
-            ansEnd = i;
-        }
+        // step2 : maxi update karte hai
+        maxi = Math.max(maxi,sum);
+
+        // step3 : sum check karte hai for negative value
         if(sum < 0){
             sum = 0;
         }
-       }
-       return maxi;
+     }
+     return maxi;
     }
 }
