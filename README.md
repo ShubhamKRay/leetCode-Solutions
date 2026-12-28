@@ -85,6 +85,7 @@ Each file or folder is organized using the problem number and name for easy navi
 | [0053-maximum-subarray](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0485-max-consecutive-ones](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0912-sort-an-array) |
@@ -204,6 +205,7 @@ Each file or folder is organized using the problem number and name for easy navi
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0704-binary-search) |
 ## Simulation
 |  |
 | ------- |
