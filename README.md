@@ -80,6 +80,7 @@ Each file or folder is organized using the problem number and name for easy navi
 | [0001-two-sum](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0053-maximum-subarray) |
@@ -204,6 +205,7 @@ Each file or folder is organized using the problem number and name for easy navi
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0704-binary-search) |
 ## Simulation
