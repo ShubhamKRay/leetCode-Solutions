@@ -124,6 +124,7 @@ Each file or folder is organized using the problem number and name for easy navi
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0509-fibonacci-number) |
@@ -207,6 +208,7 @@ Each file or folder is organized using the problem number and name for easy navi
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0704-binary-search) |
 ## Simulation
 |  |
@@ -259,4 +261,8 @@ Each file or folder is organized using the problem number and name for easy navi
 | ------- |
 | [0054-spiral-matrix](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0867-transpose-matrix) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ShubhamKRay/leetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
